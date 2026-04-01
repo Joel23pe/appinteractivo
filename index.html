@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mapa mental de app bancaria</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://gojs.net/latest/release/go.js"></script>
+</head>
+<body>
+    <h1>Mapa Mental: De la percepción del Usuario al Sistema</h1>
+    <p>Haz clic en el botón para alternar entre el modelo mental y el modelo conceptual del sistema bancario</p>
+    
+    <div id="diagram-container"></div>
+
+    <div id="controls">
+        <button id="toggleButton">Ver modelo conceptual del Sistema</button>
+        
+        <div class="legend">
+            <div class="legend-item">
+                <div class="color-box user-color"></div>
+                <span>Modelo mental de usuario</span>
+            </div>
+            <div class="legend-item">
+                <div class="color-box system-color"></div>
+                <span>Modelo conceptual del sistema</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
